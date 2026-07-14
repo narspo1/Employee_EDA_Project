@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "C:\Users\Nikil\OneDrive\Desktop\Employee_EDA_Project\main.py", line 7, in <module>
+    from src.visualization import *
+  File "C:\Users\Nikil\OneDrive\Desktop\Employee_EDA_Project\src\visualization.py", line 1, in <module>
+    import matplotlib.pyplot as plt
+  File "C:\Pooja\Python\lib\site-packages\matplotlib\__init__.py", line 161, in <module>
+    from . import _api, _version, cbook, _docstring, rcsetup
+  File "C:\Pooja\Python\lib\site-packages\matplotlib\rcsetup.py", line 26, in <module>
+    from matplotlib.backends import BackendFilter, backend_registry
+  File "C:\Pooja\Python\lib\site-packages\matplotlib\backends\__init__.py", line 1, in <module>
+    from .registry import BackendFilter, backend_registry  # noqa: F401
+ModuleNotFoundError: No module named 'matplotlib.backends.registry'
